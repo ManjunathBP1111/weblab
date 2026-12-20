@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Builder</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>My Personal Website</h1>
+    <nav>
+        <a href="index.html">Enter Details</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Enter Your Personal Details</h2>
+
+    <form id="profileForm">
+
+        <h3>Personal Information</h3>
+
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="phone" placeholder="Phone Number">
+        <input type="date" id="dob">
+        <input type="text" id="gender" placeholder="Gender">
+        <input type="text" id="address" placeholder="Address">
+
+        <h3>Educational Details</h3>
+
+        <textarea id="education" placeholder="Enter education details"></textarea>
+
+        <h3>Professional Details</h3>
+
+        <textarea id="objective" placeholder="Career Objective"></textarea>
+
+        <textarea id="skills" placeholder="Technical Skills"></textarea>
+
+        <textarea id="projects" placeholder="Projects"></textarea>
+
+        <h3>Bio-data Details</h3>
+
+        <input type="text" id="languages" placeholder="Languages Known">
+
+        <input type="text" id="hobbies" placeholder="Hobbies">
+
+        <textarea id="declaration" placeholder="Declaration"></textarea>
+
+        <button type="submit">Save Details</button>
+
+    </form>
+
+    <p id="message"></p>
+
+</div>
+
+</body>
+</html>
